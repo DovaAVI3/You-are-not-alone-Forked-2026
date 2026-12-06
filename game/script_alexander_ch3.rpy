@@ -57,7 +57,7 @@ label alexander_ch3_goodroot:
     "Я вскочил, второпях оделся. Вдруг произошло действительно что-то серьёзное?"
 
     stop background fadeout 2.0
-    scene bg_street_morning_winter with dissolve
+    scene cj_go with dissolve
     play background city fadein 1.0
 
 
@@ -68,7 +68,7 @@ label alexander_ch3_goodroot:
     "Когда я добрался до квартиры, дверь мне открыла, как я подумал, Сашина мама — с такой тёплой улыбкой, какой от ее сына не дождешься, наверное, никогда. Будто ждала меня целый день."
     
     #Фон прихожей Шнурка
-    scene bg_classroom2 with dissolve
+    scene bg_koridor_sasha with dissolve
     play music sunshine fadein 2.0
     play background room fadein 1.0
     
