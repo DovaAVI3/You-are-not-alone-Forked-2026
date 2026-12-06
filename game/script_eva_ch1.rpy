@@ -34,7 +34,7 @@ label eva_ch1:
 
     mc "Привет. Могу ли я сесть рядом? Ты первая, кто привлёк моё внимание."
 
-    show eva_ghost_normal at right2 with dissolve
+    show eva ghost normala at right2 with dissolve
 
     hide mc normal crossed at left2
     show mc sad crossed at left2
@@ -43,8 +43,8 @@ label eva_ch1:
 
     "Несмотря на неловкость в первые секунды, таинственная незнакомка улыбнулась и кивнула мне в ответ. "
 
-    hide eva_ghost_normal at right2
-    show eva_ghost_smile at right2
+    hide eva ghost normala at right2
+    show eva ghost smilea at right2
     
     "Значит, всё не так уж и плохо. Но почему тогда я до сих пор чувствую себя странно?"
 
@@ -63,8 +63,8 @@ label eva_ch1:
             show mc smile crossed at left2
 
             "Я улыбнулся в ответ. Вроде бы обычное дело — человеку улыбнуться, когда он тебе улыбается. "
-            hide eva_ghost_normal at right2
-            show eva_ghost_smile at right2
+            hide eva ghost normala at right2
+            show eva ghost smilea at right2
             "Но почему-то внутри всё сжалось. Не от страха, нет. Скорее от какой-то странной неловкости, будто что-то не так.."
 
             play sound ghost_giggle 
@@ -118,13 +118,6 @@ label eva_ch1:
             "Я просто кивнул, потому что побоялся снова сделать или сказать что-то не то. Хотя бы так — не усугублять. А затем решил не упускать появившуюся возможность перевести разговор на другую тему."
 
             mc "Может, расскажешь мне о моих новых одногруппниках? Мне интересно, с кем я проведу оставшиеся студенческие годы буду учиться бок о бок."
-
-
-            
-
-
-
     
-
-
-
+    #Заглушка: конец 1 главы рута Евы.
+    jump eva_ch2

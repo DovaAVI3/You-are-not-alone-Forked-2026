@@ -4,7 +4,7 @@ define mc = Character('[mcname]', ctc="ctc_atl", ctc_position="fixed", color="#3
 define j = Character('Женя', ctc="ctc_atl", ctc_position="fixed", color="#3d3327", image='jenya', callback=name_callback, cb_name="jenya")
 define t = Character('Тимур', ctc="ctc_atl", ctc_position="fixed", color="#3d3327", image='timur', callback=name_callback, cb_name="timur")
 define a = Character('Саша', ctc="ctc_atl", ctc_position="fixed", color="#3d3327", image='alex', callback=name_callback, cb_name="alex")
-define e = Character('Ева', color="#3d3327")
+define e = Character('Ева', ctc="ctc_atl", ctc_position="fixed", color="#3d3327", image='e', callback=name_callback, cb_name="e")
 define od = Character('Ольга Дмитриевна', ctc_position="fixed", color="#3d3327", image='comenda', callback=name_callback, cb_name="comenda")
 define od_un = Character('Коменда', ctc_position="fixed", color="#3d3327", image='comenda', callback=name_callback, cb_name="comenda")
 define j_un = Character('???', ctc_position="fixed", color="#3d3327", image='jenya', callback=name_callback, cb_name="jenya")
@@ -181,6 +181,12 @@ image bb unhappya = At('bb unhappy', sprite_highlight('bb'))
 
 image cleaner neutrala = At('cleaner neutral', sprite_highlight('cleaner'))
 
+image eva alive normala = At('eva_alive_normal', sprite_highlight('e'))
+image eva alive smilea = At('eva_alive_smile', sprite_highlight('e'))
+image eva ghost normala = At('eeva_ghost_normal', sprite_highlight('e'))
+image eva ghost normal twoa = At('eva_ghost_normal2', sprite_highlight('e'))
+image eva ghost smilea = At('eva_ghost_smile', sprite_highlight('e'))
+image eva normal wintera = At('eva_normal_winter', sprite_highlight('e'))
 image eve silhouette black glow = At('eva silhouette black glow', sprite_highlight('e')) #2 глава Жени
 image eve silhouette grey glow = At('eva silhouette grey glow', sprite_highlight('e')) #1 глава Тимура
 
