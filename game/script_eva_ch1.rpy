@@ -37,6 +37,8 @@ screen guyQuestion():
             xalign 0.0895
             yalign 0.357
             auto "images/rutChoice/margo_button_%s.png" focus_mask True action [Jump("qMargo"), Return(value=None)]
+
+
 label eve:
 
     if persistent.ending1 and persistent.ending122:
@@ -69,7 +71,7 @@ label eva_ch1:
 
     mc "Привет. Могу ли я сесть рядом? Ты первая, кто привлёк моё внимание."
 
-    show eva ghost normala at right2 with dissolve
+    show eva_ghost_normal at right2 with dissolve
 
     hide mc normal crossed at left2
     show mc sad crossed at left2
@@ -78,8 +80,8 @@ label eva_ch1:
 
     "Несмотря на неловкость в первые секунды, таинственная незнакомка улыбнулась и кивнула мне в ответ. "
 
-    hide eva ghost normala at right2
-    show eva ghost smilea at right2
+    hide eva_ghost_normal at right2
+    show eva_ghost_smile at right2
     
     "Значит, всё не так уж и плохо. Но почему тогда я до сих пор чувствую себя странно?"
 
@@ -91,15 +93,15 @@ label eva_ch1:
 
     menu:
         "Улыбнуться в ответ":
-            ##$ relate_eva += 5
+            $ relate_eva += 5
             $ smile = True
             
             hide mc sad crossed at left2
             show mc smile crossed at left2
 
             "Я улыбнулся в ответ. Вроде бы обычное дело — человеку улыбнуться, когда он тебе улыбается. "
-            hide eva ghost normala at right2
-            show eva ghost smilea at right2
+            hide eva_ghost_normal at right2
+            show eva_ghost_smile at right2
             "Но почему-то внутри всё сжалось. Не от страха, нет. Скорее от какой-то странной неловкости, будто что-то не так.."
 
             play sound ghost_giggle 
@@ -131,11 +133,12 @@ label eva_ch1:
             "А может и правда со мной что-то не так? Ну кто так реагирует на обычную шутку? Надо попроще быть."
 
             "Я слегка огляделся. Может, спросить что-то про одногруппников? Хороший шанс сменить тему и узнать про новый коллектив."
-
-
+            hide mc smile crossed at left2
+            hide eva_ghost_smile at right2
 
         "Протянуть руку":
             "Я немного помедлил, но всё же решил протянуть руку для приветствия. В конце концов, это просто вежливо"
+            show mc smile crossed at left2
 
             mc "Привет, я [mcname]."
 
@@ -153,8 +156,10 @@ label eva_ch1:
             "Я просто кивнул, потому что побоялся снова сделать или сказать что-то не то. Хотя бы так — не усугублять. А затем решил не упускать появившуюся возможность перевести разговор на другую тему."
 
             mc "Может, расскажешь мне о моих новых одногруппниках? Мне интересно, с кем я проведу оставшиеся студенческие годы буду учиться бок о бок."
+            hide mc smile crossed at left2
+            hide eva_ghost_normal at right2
 
-call screen guyQuestion
+    call screen guyQuestion
     label qTimur:
         if askTimur == False:
             scene bg_classroom_blur with dissolve
@@ -381,6 +386,14 @@ call screen guyQuestion
 
         "Ещё помню, кажется, Еву. Она читала? Не помню точно, но мы о чём-то говорили. Голова кругом идёт. А, точно, ещё помню номер в её книге. Незнакомый."
 
+
+
+
+
     
+
+
+
+
     #Заглушка: конец 1 главы рута Евы.
     jump eva_ch2
