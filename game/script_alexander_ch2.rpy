@@ -67,7 +67,7 @@ label alexander_ch2:
 
     "Кто-то резко схватил меня за локоть и оттащил на тротуар. Открыв глаза, я увидел Шнурка."
 
-    show alex angry wintera at right2 with dissolve
+    show alex_winter_fear at right2 with dissolve
 
     sh "Ты с ума сошёл?! Смотреть по сторонам не учили?"
 
@@ -78,6 +78,8 @@ label alexander_ch2:
     mc "Да расслабься, я же видел, что она успеет затормозить..."
 
     "Я попытался отшутиться, натянув напряжённую улыбку."
+
+    hide alex_winter_fear at right2 with dissolve
 
     show alex very angry wintera at right2 with dissolve
 
