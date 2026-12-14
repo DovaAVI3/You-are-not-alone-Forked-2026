@@ -310,6 +310,22 @@ init 3 python:
     g.condition("persistent.poster8")
     g.image("cj_timur_good_ending")
 
+    g.button("poster9")
+    g.condition("persistent.poster9")
+    g.image("cj_alex_mc_para2")
+
+    g.button("poster10")
+    g.condition("persistent.poster10")
+    g.image("cj_alex_date")
+
+    g.button("poster11")
+    g.condition("persistent.poster11")
+    g.image("cj_alex_firsttwo")
+
+    g.button("poster12")
+    g.condition("persistent.poster12")
+    g.image("cj_eva_monster")
+
 
 transform tremble:
         alpha 1.0 xoffset 0

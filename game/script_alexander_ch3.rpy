@@ -425,6 +425,8 @@ label goodroot_timeskip:
 
     scene cj_alex_mc_para2 with dissolve
 
+    $ persistent.poster9 = True
+
     "Переведя взгляд на Сашу и уже готовясь предложить ему свою идею, я заметил всё то же обеспокоенное выражение лица, что и часом ранее — только в этот раз гораздо более тревожное."
 
     scene bg_classroom with dissolve
@@ -544,6 +546,8 @@ label alexander_ch3_margo_date:
     play music together fadein 2.0
     play background park fadein 2.0
     scene cj_alex_date with dissolve
+
+    $ persistent.poster10 = True
 
     "Неожиданно для самого себя я понял, что, кажется, становлюсь фанатом театра. Но другим это знать не обязательно. Маме уж точно..."
 
@@ -867,6 +871,8 @@ label alexander_ch3_margo_date_aftermath:
 
     stop background fadeout 2.0
     scene cj_alex_firsttwo with dissolve
+    $ persistent.poster11 = True
+
     "И вот мы уже втроём: я, зануда-отличник с позорной двойкой, и самая талантливая актриса нашего курса, оставившие в аудитории все старые тревоги и идущие куда-то вглубь города, чтобы отметить тот день, когда Шнурок понял, что в жизни есть вещи поважнее учебников."
 
     scene black with dissolve
@@ -1267,6 +1273,8 @@ label night_walk:
     "Из кустов, с противным, сухим шелестом, выползло существо. Этот призрак, который преследовал меня."
 
     scene cj_eva_monster
+
+    $ persistent.poster12 = True
 
     "Её движения были выверенными, тело изгибалось так, как не должен изгибаться человек."
 

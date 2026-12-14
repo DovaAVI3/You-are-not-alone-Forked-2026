@@ -701,10 +701,10 @@ screen gallery():
         add g.make_button("poster6", "p_6", xalign=0.6, yalign=-0.4, hover_border="images/posters/hover.png")
         add g.make_button("poster7", "p_7", xalign=-0.1, yalign=-0.4, hover_border="images/posters/hover.png")
         add g.make_button("poster8", "p_8", xalign=-0.8, yalign=-0.4, hover_border="images/posters/hover.png")
-        add g.make_button("poster6", "hover", xalign=1.3, yalign=-1.3, hover_border="images/posters/hover.png")
-        add g.make_button("poster6", "hover", xalign=0.6, yalign=-1.3, hover_border="images/posters/hover.png")
-        add g.make_button("poster6", "hover", xalign=-0.1, yalign=-1.3, hover_border="images/posters/hover.png")
-        add g.make_button("poster6", "hover", xalign=-0.8, yalign=-1.3, hover_border="images/posters/hover.png")
+        add g.make_button("poster9", "p_9", xalign=1.3, yalign=-1.3, hover_border="images/posters/hover.png")
+        add g.make_button("poster10", "p_10", xalign=0.6, yalign=-1.3, hover_border="images/posters/hover.png")
+        add g.make_button("poster11", "p_11", xalign=-0.1, yalign=-1.3, hover_border="images/posters/hover.png")
+        add g.make_button("poster12", "p_12", xalign=-0.8, yalign=-1.3, hover_border="images/posters/hover.png")
     imagebutton auto "gui/button/bt_back_%s.png" xpos 161 ypos 965 focus_mask True action Return() hovered [ Play("sound", "audio/bumaga.ogg") ]
 
 
